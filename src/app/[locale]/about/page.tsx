@@ -59,6 +59,11 @@ export default async function About({
       items: about.work.experiences.map((experience) => experience.company),
     },
     {
+      title: about.awards?.title ?? "",
+      display: about.awards?.display ?? false,
+      items: about.awards?.items.map((award) => award.event) ?? [],
+    },
+    {
       title: about.studies.title,
       display: about.studies.display,
       items: about.studies.institutions.map((institution) => institution.name),
@@ -331,6 +336,52 @@ export default async function About({
                   </div>
                 ))}
               </div>
+            </>
+          )}
+
+          {about.awards?.display && (
+            <>
+              <Heading
+                as="h2"
+                id={about.awards.title}
+                variant="display-strong-s"
+                marginBottom="m"
+              >
+                {about.awards.title}
+              </Heading>
+              <Column fillWidth gap="l" marginBottom="40">
+                {about.awards.items.map((award, index) => (
+                  <Column key={`${award.event}-${index}`} fillWidth gap="4">
+                    <Row fillWidth horizontal="between" vertical="end" gap="12" wrap>
+                      <Text id={award.event} variant="heading-strong-l">
+                        {award.event}
+                      </Text>
+                      <Text variant="body-default-s" onBackground="neutral-weak">
+                        {award.date}
+                      </Text>
+                    </Row>
+                    <Text variant="body-default-s" onBackground="brand-weak" marginBottom="8">
+                      {award.title}
+                    </Text>
+                    <Text variant="body-default-m" onBackground="neutral-weak">
+                      {award.description}
+                    </Text>
+                    {award.link && (
+                      <Row paddingTop="12">
+                        <Button
+                          href={award.link.url}
+                          suffixIcon="arrowUpRightFromSquare"
+                          label={award.link.label}
+                          size="s"
+                          weight="default"
+                          variant="secondary"
+                          target="_blank"
+                        />
+                      </Row>
+                    )}
+                  </Column>
+                ))}
+              </Column>
             </>
           )}
 

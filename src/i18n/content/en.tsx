@@ -133,6 +133,23 @@ const about: About = {
       },
     ],
   },
+  awards: {
+    display: true,
+    title: "Awards",
+    items: [
+      {
+        title: "Grand Prize",
+        event: "Itsutsubashi Impact Demo Day 2026",
+        date: "Nov 2026",
+        description: (
+          <>
+            Won the top prize at Tohoku Gakuin University's 140th-anniversary business idea contest with Passnote, a study app for working adults.
+          </>
+        ),
+        link: { label: "Read the report", url: "https://president.tgac.jp/?p=3722" },
+      },
+    ],
+  },
   studies: {
     display: true,
     title: "Studies",

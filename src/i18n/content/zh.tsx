@@ -123,6 +123,23 @@ const about: About = {
       },
     ],
   },
+  awards: {
+    display: true,
+    title: "获奖",
+    items: [
+      {
+        title: "最优秀奖",
+        event: "五橋インパクト Demo Day 2026",
+        date: "2026年11月",
+        description: (
+          <>
+            凭借面向在职人士的学习 App Passnote，在东北学院大学创立 140 周年纪念的商业创意大赛中获得最优秀奖。
+          </>
+        ),
+        link: { label: "查看校长博客报道", url: "https://president.tgac.jp/?p=3722" },
+      },
+    ],
+  },
   studies: {
     display: true,
     title: "教育经历",

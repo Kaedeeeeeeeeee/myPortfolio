@@ -169,6 +169,26 @@ export interface About extends BasePageConfig {
       }>;
     }>;
   };
+  /** Awards section */
+  awards?: {
+    /** Whether to display the awards section */
+    display: boolean;
+    /** Title for the awards section */
+    title: string;
+    /** List of awards */
+    items: Array<{
+      /** Award name, e.g. the prize */
+      title: string;
+      /** Event or competition name */
+      event: string;
+      /** When it was awarded */
+      date: string;
+      /** Short description */
+      description: React.ReactNode;
+      /** Link to a report or announcement */
+      link?: { label: string; url: string };
+    }>;
+  };
   /** Studies/education section */
   studies: {
     /** Whether to display studies section */
