@@ -129,6 +129,23 @@ const about: About = {
       },
     ],
   },
+  awards: {
+    display: true,
+    title: "受賞",
+    items: [
+      {
+        title: "最優秀賞",
+        event: "五橋インパクト Demo Day 2026",
+        date: "2026年11月",
+        description: (
+          <>
+            東北学院大学創立140周年記念のビジネスアイデアコンテストで、働く社会人向け学習アプリ Passnote により最優秀賞を受賞。
+          </>
+        ),
+        link: { label: "学長ブログの記事を見る", url: "https://president.tgac.jp/?p=3722" },
+      },
+    ],
+  },
   studies: {
     display: true,
     title: "学歴",
